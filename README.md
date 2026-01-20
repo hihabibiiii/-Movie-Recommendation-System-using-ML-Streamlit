@@ -3,7 +3,8 @@
 A content-based movie recommendation system using **Machine Learning** & **NLP** which suggests top similar movies based on cosine similarity.
 
 ---
-
+## 🚀 Live Demo
+https://sleoxax9o5piajwmtou366.streamlit.app/
 ## 🚀 Features
 
 ✔ Movie Search Bar  
